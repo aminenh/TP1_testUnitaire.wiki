@@ -14,10 +14,11 @@ Les noms de méthode sont écrits en lowerCamelCase.
  
 * **Déclaration des tableaux :**
 Toute initialisation d'un tableau peut éventuellement être formaté comme si elle était une "construction en forme de bloc." Par exemple,
-o	new int [] {           
+
+new int [] {           
   0, 1, 2, 3
 }                   
-o	new int []
+new int []
 {0, 1, 2, 3}
  
 * **Une instruction par ligne :**
