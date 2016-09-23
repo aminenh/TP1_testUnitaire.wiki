@@ -28,18 +28,4 @@ Chaque déclaration est suivie d'un saut de ligne.
  Les accolades sont utilisés lors de la déclarations avec if, else, for, do et while, même lorsque le corps est vide ou ne contient qu'une seule déclaration.
  Aucun saut de ligne avant l'accolade d'ouverture.
 Il n'y a pas de saut de ligne après l'accolade si elle est suivie par else ou une virgule.
-Exemple : 
-	return new MyClass() {
-	@Override public void method() {
-	if (condition()) {
-  	try {
-        something();
-  	} catch (ProblemException e) {
-    	recover();
-  	}
-	} else if (otherCondition()) {
-  	somethingElse();
-	} else {
-  	lastThing();
-	}
-·           }};
+
